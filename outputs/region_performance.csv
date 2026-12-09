@@ -1,0 +1,5 @@
+region,net_sales,orders,avg_order_value,sales_rank
+East,7078123.75,1724,4105.64,1
+West,6011936.9,1522,3950.02,2
+South,5875630.1,1493,3935.45,3
+North,5167755.75,1261,4098.14,4

@@ -1,0 +1,9 @@
+Raw rows: 6080
+Standardised text columns (trim + Title Case)
+Converted 30 dd/mm/yyyy dates to ISO format
+Removed duplicate order_id rows: 80
+Missing region: 60 -> recovered 60 from city
+Missing payment_method labelled 'Unknown': 45
+Fixed negative quantities (sign error): 24
+Clean rows: 6000  |  Nulls remaining: 0
+Loaded table 'sales' into retail.db
