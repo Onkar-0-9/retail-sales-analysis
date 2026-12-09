@@ -8,6 +8,12 @@ data in **Python (pandas)**, answer business questions in **SQL**, publish a for
 > random seed) and deliberately contains realistic data-quality problems. Any pattern in the results
 > reflects how the data was simulated, not a real business.
 
+## Dashboard preview
+
+![Dashboard preview](images/dashboard_preview.png)
+
+*Static preview rendered with Python from the project data. The interactive Power BI version is in progress.*
+
 ## Business questions answered
 
 | Question | Technique |
